@@ -32,7 +32,7 @@ model.fc = nn.Linear(model.fc.in_features, 4)
 
 # تحميل المودل
 model.load_state_dict(
-    torch.load("1.pth", map_location=device)
+    torch.load("ResNet18.pth", map_location=device)
 )
 
 model = model.to(device)
